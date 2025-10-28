@@ -70,13 +70,28 @@ expense-tracker/
 ```
 
 ## Time Spent
-- Setup: TBD
-- Backend: TBD
-- Frontend: TBD
-- Testing: TBD
+- Setup: 30 minutes
+- Backend: 90 minutes
+- Frontend: 60 minutes
+- Email Integration: 45 minutes
+- Testing: 15 minutes
+**Total: ~4 hours**
 
 ## Decisions Made
-- TBD
+- Used Brevo (Sendinblue) for email service due to simple API and free tier
+- Set budget limit to $1000 (configurable via .env)
+- Email alert triggers when creating an expense that pushes total over limit
+- Used inline styles in React components for simplicity (no CSS framework)
+- Kept data structure flat as per Selego coding standards
 
 ## Challenges Faced
-- TBD
+- Initial MongoDB authentication issue - resolved by adding EMAIL_TO to .env
+- Email service setup required careful API key configuration
+- Overall completed within time limit with all core features working
+
+## Email Service Setup
+Using Brevo (Sendinblue):
+1. Sign up at https://www.brevo.com/
+2. Get API key from Settings → SMTP & API → API Keys
+3. Add to .env file as EMAIL_API_KEY
+4. Email alerts sent automatically when total expenses exceed $1000
